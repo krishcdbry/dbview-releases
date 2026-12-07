@@ -49,9 +49,9 @@ See [CHANGELOG.md](./CHANGELOG.md) for detailed release notes.
 
 For bug reports and feature requests:
 - Use the in-app feedback system (click feedback icon in status bar)
-- Visit [dbview.io](https://dbview.io)
+- Visit [dbview.dev](https://dbview.dev)
 
 ## Links
 
-- Website: [dbview.io](https://dbview.io)
-- Documentation: [dbview.io/docs](https://www.dbview.io/docs)
+- Website: [dbview.dev](https://dbview.dev)
+- Documentation: [dbview.dev/docs](https://dbview.dev/docs)
