@@ -1,0 +1,15 @@
+{
+  "version": "1.0.10",
+  "notes": "# DBView 1.0.10\n\nDBView has a new home: **[dbview.dev](https://dbview.dev)**.\n\n- Updates, the website, docs and feedback now use dbview.dev. Your connections, saved queries and\n  settings stay as they are.\n- **Why this update matters:** earlier versions check for updates at dbview.io, which is going\n  away, so they would stop being offered updates. Old dbview.io links will stop working too; use\n  dbview.dev.\n- Coming from 1.0.8 or earlier? You'll now see what's new in 1.0.9 after updating: queries you can\n  stop, connections that reconnect on their own, your last session restored on launch, SSH host-key\n  checks, and a sample database to explore. The full list is at\n  [dbview.dev/releases](https://dbview.dev/releases).",
+  "pub_date": "2026-12-07T10:08:02Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeHRLSExOWS92WVFNRzF1cUNsZGFXK0hVWGVibFI5dEt0akw5MnhFMGlqZWpFSXRCVjNKZnU2VkNmQ203NDhYTklNdFluSUFjd2xNbXB0elBiemdHSWY5cjFYRXpqbndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjM2Mzg2CWZpbGU6REJWaWV3XzEuMC4xMF9hYXJjaDY0LmFwcC50YXIuZ3oKdVJOeTJjZlFsNkRFa3ErOHRGVlQ2UVh4UWNjUnZ1VUZOMG82U0JwdXMxRDBkTGFjelh2Yk42Q2xyZTg4WGkwY3ZubTVHVERFU2pVenlKZkpLakRCQ3c9PQo=",
+      "url": "https://github.com/krishcdbry/dbview-releases/raw/main/v1.0.10/DBView_1.0.10_aarch64.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeHRLSExOWS92WVE0bmxTUExNUWsyYTBQWUQyVUlnMXE1Qm5PYXhoWFAwQnRwRENKRW1aYUhsSmNMTXEyN2owZEVpTVVGSjkvbUVQVDFIV29CSEVwTWtDMVBlb05vakF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjM2Mzg3CWZpbGU6REJWaWV3XzEuMC4xMF94NjQuYXBwLnRhci5negpzODRDeW8vdU9WemdiMTVOa0p5RFkwek9oZDFtYmVhUGJIdWZrbUU3SmpuUDlMR003K0NJUTc4eFQ2WHlZT2FMUTh0WHhQV0xVR0wyVDJ0QXFaZG1Cdz09Cg==",
+      "url": "https://github.com/krishcdbry/dbview-releases/raw/main/v1.0.10/DBView_1.0.10_x64.app.tar.gz"
+    }
+  }
+}
